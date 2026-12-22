@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T09:35:22.351675+00:00",
+"updated": "2026-12-22T09:39:07.293539+00:00",
 "games": [
 {
 "id": 1245620,
@@ -110,15 +110,6 @@
 "low": 341.23
 },
 {
-"id": 3240220,
-"name": "Grand Theft Auto V Enhanced",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-"price": 479.5,
-"full": 959.0,
-"discount": 50,
-"low": 479.5
-},
-{
 "id": 4521650,
 "name": "Farm & Feast",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4521650/e391e81e2ecff2df14b485a5fbe68e092a9244e5/header_alt_assets_1.jpg?t=1797534050",
@@ -126,6 +117,15 @@
 "full": 279.0,
 "discount": 25,
 "low": 209.25
+},
+{
+"id": 3240220,
+"name": "Grand Theft Auto V Enhanced",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+"price": 479.5,
+"full": 959.0,
+"discount": 50,
+"low": 479.5
 },
 {
 "id": 1172620,
@@ -146,15 +146,6 @@
 "low": null
 },
 {
-"id": 730,
-"name": "Counter-Strike 2",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
-"price": 0,
-"full": null,
-"discount": 0,
-"low": null
-},
-{
 "id": 381210,
 "name": "Dead by Daylight",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
@@ -164,31 +155,13 @@
 "low": 159.6
 },
 {
-"id": 2358720,
-"name": "Black Myth: Wukong",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
-"price": 1259.3,
-"full": 1799.0,
-"discount": 30,
-"low": 1259.3
-},
-{
-"id": 1091500,
-"name": "Cyberpunk 2077",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-"price": 539.7,
-"full": 1799.0,
-"discount": 70,
-"low": 539.7
-},
-{
-"id": 4530370,
-"name": "Football Manager 27",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
-"price": 1432.0,
-"full": 1790.0,
-"discount": 20,
-"low": 1432.0
+"id": 730,
+"name": "Counter-Strike 2",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
+"price": 0,
+"full": null,
+"discount": 0,
+"low": null
 },
 {
 "id": 3513350,
@@ -200,13 +173,13 @@
 "low": null
 },
 {
-"id": 1222670,
-"name": "The Sims™ 4",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1796320862",
-"price": 0,
-"full": null,
-"discount": 0,
-"low": null
+"id": 1091500,
+"name": "Cyberpunk 2077",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+"price": 539.7,
+"full": 1799.0,
+"discount": 70,
+"low": 539.7
 },
 {
 "id": 553850,
@@ -218,13 +191,31 @@
 "low": 967.5
 },
 {
-"id": 534380,
-"name": "Dying Light 2 Stay Human: Reloaded Edition",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1797615303",
-"price": 189.9,
-"full": 1899.0,
-"discount": 90,
-"low": 189.9
+"id": 2358720,
+"name": "Black Myth: Wukong",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+"price": 1259.3,
+"full": 1799.0,
+"discount": 30,
+"low": 1259.3
+},
+{
+"id": 4530370,
+"name": "Football Manager 27",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
+"price": 1432.0,
+"full": 1790.0,
+"discount": 20,
+"low": 1432.0
+},
+{
+"id": 1222670,
+"name": "The Sims™ 4",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1796320862",
+"price": 0,
+"full": null,
+"discount": 0,
+"low": null
 },
 {
 "id": 4435490,
@@ -236,6 +227,15 @@
 "low": 1399.3
 },
 {
+"id": 534380,
+"name": "Dying Light 2 Stay Human: Reloaded Edition",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1797615303",
+"price": 189.9,
+"full": 1899.0,
+"discount": 90,
+"low": 189.9
+},
+{
 "id": 2215430,
 "name": "Ghost of Tsushima DIRECTOR'S CUT",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
@@ -243,15 +243,6 @@
 "full": 1690.0,
 "discount": 50,
 "low": 845.0
-},
-{
-"id": 4115450,
-"name": "Phantom Blade Zero",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
-"price": 1490.0,
-"full": 1490.0,
-"discount": 0,
-"low": 1490.0
 },
 {
 "id": 990080,
@@ -263,13 +254,13 @@
 "low": 189.0
 },
 {
-"id": 2246340,
-"name": "Monster Hunter Wilds",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
-"price": 817.5,
-"full": 1090.0,
-"discount": 25,
-"low": 817.5
+"id": 4115450,
+"name": "Phantom Blade Zero",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
+"price": 1490.0,
+"full": 1490.0,
+"discount": 0,
+"low": 1490.0
 },
 {
 "id": 2807960,
@@ -281,13 +272,13 @@
 "low": 499.75
 },
 {
-"id": 2483190,
-"name": "Forza Horizon 6",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
-"price": 1499.25,
-"full": 1999.0,
+"id": 2246340,
+"name": "Monster Hunter Wilds",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
+"price": 817.5,
+"full": 1090.0,
 "discount": 25,
-"low": 1499.25
+"low": 817.5
 },
 {
 "id": 4262460,
@@ -297,6 +288,15 @@
 "full": null,
 "discount": 0,
 "low": null
+},
+{
+"id": 2483190,
+"name": "Forza Horizon 6",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+"price": 1499.25,
+"full": 1999.0,
+"discount": 25,
+"low": 1499.25
 },
 {
 "id": 1144200,
@@ -326,15 +326,6 @@
 "low": null
 },
 {
-"id": 376210,
-"name": "The Isle",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/376210/f0957ab46a3bb112d2ad7a22bb9df134fa67f334/header.jpg?t=1797227959",
-"price": 268.0,
-"full": 400.0,
-"discount": 33,
-"low": 268.0
-},
-{
 "id": 4150720,
 "name": "Drunken Goddess Reflux",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
@@ -344,9 +335,27 @@
 "low": 69.0
 },
 {
+"id": 376210,
+"name": "The Isle",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/376210/f0957ab46a3bb112d2ad7a22bb9df134fa67f334/header.jpg?t=1797227959",
+"price": 268.0,
+"full": 400.0,
+"discount": 33,
+"low": 268.0
+},
+{
 "id": 230410,
 "name": "Warframe",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+"price": 0,
+"full": null,
+"discount": 0,
+"low": null
+},
+{
+"id": 1665460,
+"name": "eFootball™",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665460/86619d0fb7126b3d5276004175f9a62181223c0f/header.jpg?t=1796263208",
 "price": 0,
 "full": null,
 "discount": 0,
@@ -362,13 +371,13 @@
 "low": 1592.0
 },
 {
-"id": 1665460,
-"name": "eFootball™",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1665460/86619d0fb7126b3d5276004175f9a62181223c0f/header.jpg?t=1796263208",
-"price": 0,
-"full": null,
-"discount": 0,
-"low": null
+"id": 1158160,
+"name": "Coral Island",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/header.jpg?t=1796663532",
+"price": 348.0,
+"full": 580.0,
+"discount": 40,
+"low": 348.0
 },
 {
 "id": 3764200,
@@ -380,22 +389,22 @@
 "low": 1077.3
 },
 {
-"id": 1158160,
-"name": "Coral Island",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/header.jpg?t=1796663532",
-"price": 348.0,
-"full": 580.0,
-"discount": 40,
-"low": 348.0
-},
-{
-"id": 236390,
-"name": "War Thunder",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
+"id": 2767030,
+"name": "Marvel Rivals",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
 "price": 0,
 "full": null,
 "discount": 0,
 "low": null
+},
+{
+"id": 1593500,
+"name": "God of War",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
+"price": 516.0,
+"full": 1290.0,
+"discount": 60,
+"low": 516.0
 },
 {
 "id": 3768760,
@@ -416,13 +425,31 @@
 "low": 121.0
 },
 {
-"id": 2767030,
-"name": "Marvel Rivals",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+"id": 236390,
+"name": "War Thunder",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
 "price": 0,
 "full": null,
 "discount": 0,
 "low": null
+},
+{
+"id": 1817070,
+"name": "Marvel’s Spider-Man Remastered",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+"price": 676.0,
+"full": 1690.0,
+"discount": 60,
+"low": 676.0
+},
+{
+"id": 814380,
+"name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+"price": 1049.5,
+"full": 2099.0,
+"discount": 50,
+"low": 1049.5
 },
 {
 "id": 1149460,
@@ -443,51 +470,6 @@
 "low": 395.0
 },
 {
-"id": 1326470,
-"name": "Sons Of The Forest",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-"price": 159.3,
-"full": 590.0,
-"discount": 73,
-"low": 159.3
-},
-{
-"id": 1593500,
-"name": "God of War",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
-"price": 516.0,
-"full": 1290.0,
-"discount": 60,
-"low": 516.0
-},
-{
-"id": 1868140,
-"name": "DAVE THE DIVER",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/81bdb3bce15d27ca1b4554a642d91096e89be229/header.jpg?t=1791478061",
-"price": 200.0,
-"full": 400.0,
-"discount": 50,
-"low": 200.0
-},
-{
-"id": 4570720,
-"name": "DragonSword : Awakening",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg?t=1797472374",
-"price": 480.0,
-"full": 640.0,
-"discount": 25,
-"low": 480.0
-},
-{
-"id": 1817070,
-"name": "Marvel’s Spider-Man Remastered",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
-"price": 676.0,
-"full": 1690.0,
-"discount": 60,
-"low": 676.0
-},
-{
 "id": 3932890,
 "name": "Escape from Tarkov",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382",
@@ -495,15 +477,6 @@
 "full": 650.0,
 "discount": 25,
 "low": 487.5
-},
-{
-"id": 814380,
-"name": "Sekiro™: Shadows Die Twice - GOTY Edition",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-"price": 1049.5,
-"full": 2099.0,
-"discount": 50,
-"low": 1049.5
 },
 {
 "id": 2909400,
@@ -515,22 +488,40 @@
 "low": 253.65
 },
 {
-"id": 2139460,
-"name": "Once Human",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/93033ad793fb6edf344a947d01cc886201fb3b15/header.jpg?t=1797820936",
-"price": 0,
-"full": null,
-"discount": 0,
-"low": null
+"id": 4570720,
+"name": "DragonSword : Awakening",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg?t=1797472374",
+"price": 480.0,
+"full": 640.0,
+"discount": 25,
+"low": 480.0
 },
 {
-"id": 218620,
-"name": "PAYDAY 2",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/687224c82461927fd7acd91c4c3f9e9b515bd4f5/header_alt_assets_2.jpg?t=1797602975",
-"price": 19.9,
-"full": 199.0,
-"discount": 90,
-"low": 19.9
+"id": 1326470,
+"name": "Sons Of The Forest",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+"price": 159.3,
+"full": 590.0,
+"discount": 73,
+"low": 159.3
+},
+{
+"id": 1868140,
+"name": "DAVE THE DIVER",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/81bdb3bce15d27ca1b4554a642d91096e89be229/header.jpg?t=1791478061",
+"price": 200.0,
+"full": 400.0,
+"discount": 50,
+"low": 200.0
+},
+{
+"id": 2537590,
+"name": "Microsoft Flight Simulator 2024",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2537590/header.jpg?t=1791557822",
+"price": 1714.3,
+"full": 2449.0,
+"discount": 30,
+"low": 1714.3
 },
 {
 "id": 2183900,
@@ -540,6 +531,24 @@
 "full": 1490.0,
 "discount": 76,
 "low": 357.6
+},
+{
+"id": 582660,
+"name": "Black Desert",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/7444f5736514ea31b50493dd82c045b6789b185f/header.jpg?t=1797551783",
+"price": 60.0,
+"full": 200.0,
+"discount": 70,
+"low": 60.0
+},
+{
+"id": 550,
+"name": "Left 4 Dead 2",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
+"price": 37.8,
+"full": 189.0,
+"discount": 80,
+"low": 37.8
 },
 {
 "id": 359550,
@@ -560,22 +569,13 @@
 "low": null
 },
 {
-"id": 550,
-"name": "Left 4 Dead 2",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
-"price": 37.8,
-"full": 189.0,
-"discount": 80,
-"low": 37.8
-},
-{
-"id": 582660,
-"name": "Black Desert",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/7444f5736514ea31b50493dd82c045b6789b185f/header.jpg?t=1797551783",
-"price": 60.0,
-"full": 200.0,
-"discount": 70,
-"low": 60.0
+"id": 2139460,
+"name": "Once Human",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2139460/93033ad793fb6edf344a947d01cc886201fb3b15/header.jpg?t=1797820936",
+"price": 0,
+"full": null,
+"discount": 0,
+"low": null
 },
 {
 "id": 2050650,
@@ -587,6 +587,15 @@
 "low": 272.5
 },
 {
+"id": 2507950,
+"name": "Delta Force",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
+"price": 0,
+"full": null,
+"discount": 0,
+"low": null
+},
+{
 "id": 1910150,
 "name": "Walk of Life",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1910150/5880fd478d1016d6ddb553dcd186d3c429183195/header.jpg?t=1797843834",
@@ -594,24 +603,6 @@
 "full": 449.0,
 "discount": 50,
 "low": 224.5
-},
-{
-"id": 2322010,
-"name": "God of War Ragnarök",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
-"price": 1014.0,
-"full": 1690.0,
-"discount": 40,
-"low": 1014.0
-},
-{
-"id": 3717340,
-"name": "Yakuza Kiwami 2",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717340/894621031b664c828e8114c42934a098e38d182b/header.jpg?t=1797348518",
-"price": 66.9,
-"full": 669.0,
-"discount": 90,
-"low": 66.9
 },
 {
 "id": 1462040,
@@ -623,13 +614,13 @@
 "low": 250.38
 },
 {
-"id": 1407200,
-"name": "World of Tanks",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1797596666",
-"price": 0,
-"full": null,
-"discount": 0,
-"low": null
+"id": 3717340,
+"name": "Yakuza Kiwami 2",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717340/894621031b664c828e8114c42934a098e38d182b/header.jpg?t=1797348518",
+"price": 66.9,
+"full": 669.0,
+"discount": 90,
+"low": 66.9
 },
 {
 "id": 3717330,
@@ -641,6 +632,33 @@
 "low": 44.9
 },
 {
+"id": 2322010,
+"name": "God of War Ragnarök",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+"price": 1014.0,
+"full": 1690.0,
+"discount": 40,
+"low": 1014.0
+},
+{
+"id": 648800,
+"name": "Raft",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
+"price": 247.23,
+"full": 369.0,
+"discount": 33,
+"low": 247.23
+},
+{
+"id": 1407200,
+"name": "World of Tanks",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1797596666",
+"price": 0,
+"full": null,
+"discount": 0,
+"low": null
+},
+{
 "id": 108600,
 "name": "Project Zomboid",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
@@ -648,15 +666,6 @@
 "full": 459.0,
 "discount": 33,
 "low": 307.53
-},
-{
-"id": 2399830,
-"name": "ARK: Survival Ascended",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1797457053",
-"price": 407.5,
-"full": 1630.0,
-"discount": 75,
-"low": 407.5
 },
 {
 "id": 4356430,
@@ -668,6 +677,24 @@
 "low": 716.0
 },
 {
+"id": 218620,
+"name": "PAYDAY 2",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/687224c82461927fd7acd91c4c3f9e9b515bd4f5/header_alt_assets_2.jpg?t=1797602975",
+"price": 19.9,
+"full": 199.0,
+"discount": 90,
+"low": 19.9
+},
+{
+"id": 2399830,
+"name": "ARK: Survival Ascended",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1797457053",
+"price": 407.5,
+"full": 1630.0,
+"discount": 75,
+"low": 407.5
+},
+{
 "id": 3224770,
 "name": "Umamusume: Pretty Derby",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224770/4c813a42cc79c64901f2e1fa3dce196366844613/header.jpg?t=1796027695",
@@ -677,6 +704,15 @@
 "low": null
 },
 {
+"id": 1285190,
+"name": "Borderlands 4",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/986a88d1b0e1420b00183def2a7034508353afa3/header.jpg?t=1795638417",
+"price": 590.7,
+"full": 1790.0,
+"discount": 67,
+"low": 590.7
+},
+{
 "id": 1551360,
 "name": "Forza Horizon 5",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1788546569",
@@ -684,15 +720,6 @@
 "full": 1899.0,
 "discount": 60,
 "low": 759.6
-},
-{
-"id": 648800,
-"name": "Raft",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
-"price": 247.23,
-"full": 369.0,
-"discount": 33,
-"low": 247.23
 },
 {
 "id": 440,
@@ -713,15 +740,6 @@
 "low": 210.6
 },
 {
-"id": 1285190,
-"name": "Borderlands 4",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/986a88d1b0e1420b00183def2a7034508353afa3/header.jpg?t=1795638417",
-"price": 590.7,
-"full": 1790.0,
-"discount": 67,
-"low": 590.7
-},
-{
 "id": 2456740,
 "name": "inZOI",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/89acee5c3d965af802002617d6c130e5e03bd240/header.jpg?t=1796200258",
@@ -729,15 +747,6 @@
 "full": 1149.0,
 "discount": 20,
 "low": 919.2
-},
-{
-"id": 2537590,
-"name": "Microsoft Flight Simulator 2024",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2537590/header.jpg?t=1791557822",
-"price": 1714.3,
-"full": 2449.0,
-"discount": 30,
-"low": 1714.3
 },
 {
 "id": 2208920,
@@ -749,31 +758,13 @@
 "low": 160.0
 },
 {
-"id": 1888930,
-"name": "The Last of Us™ Part I",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg?t=1750959031",
-"price": 845.0,
-"full": 1690.0,
-"discount": 50,
-"low": 845.0
-},
-{
-"id": 3219030,
-"name": "Planet Zoo 2",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/a5131aa4b84d04a55e3b9c561d7c886cc22bbe1c/header.jpg?t=1796056795",
-"price": 863.2,
-"full": 1079.0,
-"discount": 20,
-"low": 863.2
-},
-{
-"id": 949230,
-"name": "Cities: Skylines II",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg?t=1796220173",
-"price": 951.3,
-"full": 1359.0,
-"discount": 30,
-"low": 951.3
+"id": 1547000,
+"name": "Grand Theft Auto: San Andreas – The Definitive Edition",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1547000/header.jpg?t=1781138712",
+"price": 491.7,
+"full": 1490.0,
+"discount": 67,
+"low": 491.7
 },
 {
 "id": 2338140,
@@ -785,6 +776,24 @@
 "low": 269.7
 },
 {
+"id": 1623730,
+"name": "Palworld",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+"price": 413.0,
+"full": 590.0,
+"discount": 30,
+"low": 413.0
+},
+{
+"id": 949230,
+"name": "Cities: Skylines II",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg?t=1796220173",
+"price": 951.3,
+"full": 1359.0,
+"discount": 30,
+"low": 951.3
+},
+{
 "id": 5099290,
 "name": "Dub Night Live",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1797259176",
@@ -794,13 +803,13 @@
 "low": 48.0
 },
 {
-"id": 261550,
-"name": "Mount & Blade II: Bannerlord",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
-"price": 599.6,
-"full": 1499.0,
-"discount": 60,
-"low": 599.6
+"id": 1142710,
+"name": "Total War: WARHAMMER III",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1795791045",
+"price": 139.0,
+"full": 1390.0,
+"discount": 90,
+"low": 139.0
 },
 {
 "id": 1222680,
@@ -812,40 +821,13 @@
 "low": 94.95
 },
 {
-"id": 1547000,
-"name": "Grand Theft Auto: San Andreas – The Definitive Edition",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1547000/header.jpg?t=1781138712",
-"price": 491.7,
-"full": 1490.0,
-"discount": 67,
-"low": 491.7
-},
-{
-"id": 2651280,
-"name": "Marvel's Spider-Man 2",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg?t=1763569811",
-"price": 1132.3,
+"id": 1888930,
+"name": "The Last of Us™ Part I",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg?t=1750959031",
+"price": 845.0,
 "full": 1690.0,
-"discount": 33,
-"low": 1132.3
-},
-{
-"id": 2947440,
-"name": "SILENT HILL f",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-"price": 498.99,
-"full": 1782.14,
-"discount": 72,
-"low": 498.99
-},
-{
-"id": 1142710,
-"name": "Total War: WARHAMMER III",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1795791045",
-"price": 139.0,
-"full": 1390.0,
-"discount": 90,
-"low": 139.0
+"discount": 50,
+"low": 845.0
 },
 {
 "id": 1771300,
@@ -866,13 +848,22 @@
 "low": null
 },
 {
-"id": 105600,
-"name": "Terraria",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
-"price": 110.0,
-"full": 220.0,
-"discount": 50,
-"low": 110.0
+"id": 1238810,
+"name": "Battlefield™ V",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/header.jpg?t=1772707365",
+"price": 69.95,
+"full": 1399.0,
+"discount": 95,
+"low": 69.95
+},
+{
+"id": 2947440,
+"name": "SILENT HILL f",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
+"price": 498.99,
+"full": 1782.14,
+"discount": 72,
+"low": 498.99
 },
 {
 "id": 4260840,
@@ -911,31 +902,13 @@
 "low": null
 },
 {
-"id": 1238810,
-"name": "Battlefield™ V",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/header.jpg?t=1772707365",
-"price": 69.95,
-"full": 1399.0,
-"discount": 95,
-"low": 69.95
-},
-{
-"id": 2531310,
-"name": "The Last of Us™ Part II Remastered",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg?t=1750959180",
-"price": 864.3,
-"full": 1290.0,
-"discount": 33,
-"low": 864.3
-},
-{
-"id": 1623730,
-"name": "Palworld",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
-"price": 413.0,
-"full": 590.0,
-"discount": 30,
-"low": 413.0
+"id": 105600,
+"name": "Terraria",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
+"price": 110.0,
+"full": 220.0,
+"discount": 50,
+"low": 110.0
 },
 {
 "id": 1361210,
@@ -965,15 +938,6 @@
 "low": 300.0
 },
 {
-"id": 2161700,
-"name": "Persona 3 Reload",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg?t=1764776430",
-"price": 537.0,
-"full": 1790.0,
-"discount": 70,
-"low": 537.0
-},
-{
 "id": 2406770,
 "name": "Bodycam",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
@@ -983,13 +947,13 @@
 "low": 510.0
 },
 {
-"id": 1426210,
-"name": "It Takes Two",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1796999535",
-"price": 219.8,
-"full": 1099.0,
-"discount": 80,
-"low": 219.8
+"id": 261550,
+"name": "Mount & Blade II: Bannerlord",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
+"price": 599.6,
+"full": 1499.0,
+"discount": 60,
+"low": 599.6
 },
 {
 "id": 513710,
@@ -1010,31 +974,31 @@
 "low": 991.0
 },
 {
-"id": 1203620,
-"name": "Enshrouded",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
-"price": 631.2,
-"full": 789.0,
-"discount": 20,
-"low": 631.2
+"id": 2161700,
+"name": "Persona 3 Reload",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg?t=1764776430",
+"price": 537.0,
+"full": 1790.0,
+"discount": 70,
+"low": 537.0
 },
 {
-"id": 1659040,
-"name": "HITMAN World of Assassination",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/a5296d01885f78286a5dea976a039f4b3bc45cf9/header_alt_assets_17.jpg?t=1797249952",
-"price": 59.0,
+"id": 1426210,
+"name": "It Takes Two",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1796999535",
+"price": 219.8,
+"full": 1099.0,
+"discount": 80,
+"low": 219.8
+},
+{
+"id": 3101040,
+"name": "Magical Girl Witch Trials",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/header.jpg?t=1797840539",
+"price": 472.0,
 "full": 590.0,
-"discount": 90,
-"low": 59.0
-},
-{
-"id": 346110,
-"name": "ARK: Survival Evolved",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/header.jpg?t=1793226330",
-"price": 207.9,
-"full": 315.0,
-"discount": 34,
-"low": 207.9
+"discount": 20,
+"low": 472.0
 },
 {
 "id": 2124490,
@@ -1073,6 +1037,15 @@
 "low": 545.0
 },
 {
+"id": 1659040,
+"name": "HITMAN World of Assassination",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/a5296d01885f78286a5dea976a039f4b3bc45cf9/header_alt_assets_17.jpg?t=1797249952",
+"price": 59.0,
+"full": 590.0,
+"discount": 90,
+"low": 59.0
+},
+{
 "id": 4893850,
 "name": "The Serena Villa Files",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4893850/786c3f442974f0a0b1cfd33bbc651f4f2c6128ee/header_alt_assets_0.jpg?t=1797554508",
@@ -1080,6 +1053,24 @@
 "full": 369.0,
 "discount": 10,
 "low": 332.1
+},
+{
+"id": 3219030,
+"name": "Planet Zoo 2",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/a5131aa4b84d04a55e3b9c561d7c886cc22bbe1c/header.jpg?t=1796056795",
+"price": 863.2,
+"full": 1079.0,
+"discount": 20,
+"low": 863.2
+},
+{
+"id": 2531310,
+"name": "The Last of Us™ Part II Remastered",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg?t=1750959180",
+"price": 864.3,
+"full": 1290.0,
+"discount": 33,
+"low": 864.3
 },
 {
 "id": 3751950,
@@ -1100,9 +1091,18 @@
 "low": 833.0
 },
 {
-"id": 2507950,
-"name": "Delta Force",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg?t=1797576480",
+"id": 2651280,
+"name": "Marvel's Spider-Man 2",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg?t=1763569811",
+"price": 1132.3,
+"full": 1690.0,
+"discount": 33,
+"low": 1132.3
+},
+{
+"id": 4025700,
+"name": "Heartopia",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4025700/2228fe487077813485fe804a4f8311c289d69901/header_alt_assets_1.jpg?t=1794428767",
 "price": 0,
 "full": null,
 "discount": 0,
@@ -1116,6 +1116,15 @@
 "full": null,
 "discount": 0,
 "low": null
+},
+{
+"id": 1808500,
+"name": "ARC Raiders",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
+"price": 524.5,
+"full": 1049.0,
+"discount": 50,
+"low": 524.5
 },
 {
 "id": 292030,
@@ -1145,22 +1154,22 @@
 "low": 407.7
 },
 {
-"id": 3101040,
-"name": "Magical Girl Witch Trials",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/header.jpg?t=1797840539",
-"price": 472.0,
-"full": 590.0,
-"discount": 20,
-"low": 472.0
+"id": 1817190,
+"name": "Marvel’s Spider-Man: Miles Morales",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/header.jpg?t=1787838710",
+"price": 516.0,
+"full": 1290.0,
+"discount": 60,
+"low": 516.0
 },
 {
-"id": 4025700,
-"name": "Heartopia",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4025700/2228fe487077813485fe804a4f8311c289d69901/header_alt_assets_1.jpg?t=1794428767",
-"price": 0,
-"full": null,
-"discount": 0,
-"low": null
+"id": 346110,
+"name": "ARK: Survival Evolved",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/header.jpg?t=1793226330",
+"price": 207.9,
+"full": 315.0,
+"discount": 34,
+"low": 207.9
 },
 {
 "id": 594650,
@@ -1179,24 +1188,6 @@
 "full": 159.0,
 "discount": 38,
 "low": 98.58
-},
-{
-"id": 227300,
-"name": "Euro Truck Simulator 2",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
-"price": 107.49,
-"full": 429.99,
-"discount": 75,
-"low": 107.49
-},
-{
-"id": 3059520,
-"name": "F1® 25",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059520/76dc8ac45f1bd6dec26e04434ca1c8814e7bb330/header.jpg?t=1786646076",
-"price": 839.4,
-"full": 1399.0,
-"discount": 40,
-"low": 839.4
 },
 {
 "id": 2584270,
@@ -1226,6 +1217,15 @@
 "low": 1393.0
 },
 {
+"id": 227300,
+"name": "Euro Truck Simulator 2",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+"price": 107.49,
+"full": 429.99,
+"discount": 75,
+"low": 107.49
+},
+{
 "id": 3489700,
 "name": "Stellar Blade™",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/header.jpg?t=1776466244",
@@ -1244,15 +1244,6 @@
 "low": 1405.8
 },
 {
-"id": 252490,
-"name": "Rust",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
-"price": 395.0,
-"full": 790.0,
-"discount": 50,
-"low": 395.0
-},
-{
 "id": 2272360,
 "name": "Warhammer 40,000: Dawn of War IV",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1797861289",
@@ -1262,13 +1253,13 @@
 "low": 2009.0
 },
 {
-"id": 1808500,
-"name": "ARC Raiders",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/11ddff01a57313a3cc3fa0b74dc78a13b3a3fce1/header_alt_assets_11.jpg?t=1796894673",
-"price": 524.5,
-"full": 1049.0,
-"discount": 50,
-"low": 524.5
+"id": 3059520,
+"name": "F1® 25",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059520/76dc8ac45f1bd6dec26e04434ca1c8814e7bb330/header.jpg?t=1786646076",
+"price": 839.4,
+"full": 1399.0,
+"discount": 40,
+"low": 839.4
 },
 {
 "id": 2399420,
@@ -1278,6 +1269,15 @@
 "full": 1300.0,
 "discount": 45,
 "low": 715.0
+},
+{
+"id": 252490,
+"name": "Rust",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+"price": 395.0,
+"full": 790.0,
+"discount": 50,
+"low": 395.0
 },
 {
 "id": 3274580,
@@ -1298,15 +1298,6 @@
 "low": null
 },
 {
-"id": 2054970,
-"name": "Dragon's Dogma 2",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg?t=1791504871",
-"price": 817.5,
-"full": 1090.0,
-"discount": 25,
-"low": 817.5
-},
-{
 "id": 663090,
 "name": "Granado Espada",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/663090/header.jpg?t=1788427028",
@@ -1325,15 +1316,6 @@
 "low": 1890.0
 },
 {
-"id": 255710,
-"name": "Cities: Skylines",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg?t=1797529722",
-"price": 245.7,
-"full": 819.0,
-"discount": 70,
-"low": 245.7
-},
-{
 "id": 2074920,
 "name": "The First Descendant",
 "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/defeb6250e6fafc1fec7967914c28b9715d6e639/header.jpg?t=1797403569",
@@ -1343,13 +1325,31 @@
 "low": null
 },
 {
-"id": 1336490,
-"name": "Against the Storm",
-"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/4df5edc84dea5dae1269f3f95c2bd2cf22333af6/header.jpg?t=1797516394",
-"price": 49.9,
-"full": 499.0,
-"discount": 90,
-"low": 49.9
+"id": 1913370,
+"name": "OPERATOR",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913370/14226ddfb2a04462a2792e32da4cbceb88c71d05/header_alt_assets_2.jpg?t=1797391387",
+"price": 549.0,
+"full": 549.0,
+"discount": 0,
+"low": 549.0
+},
+{
+"id": 1203620,
+"name": "Enshrouded",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+"price": 631.2,
+"full": 789.0,
+"discount": 20,
+"low": 631.2
+},
+{
+"id": 1446780,
+"name": "MONSTER HUNTER RISE",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg?t=1792548454",
+"price": 218.0,
+"full": 1090.0,
+"discount": 80,
+"low": 218.0
 },
 {
 "id": 535930,
@@ -1359,6 +1359,33 @@
 "full": 790.0,
 "discount": 90,
 "low": 79.0
+},
+{
+"id": 2054970,
+"name": "Dragon's Dogma 2",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg?t=1791504871",
+"price": 817.5,
+"full": 1090.0,
+"discount": 25,
+"low": 817.5
+},
+{
+"id": 255710,
+"name": "Cities: Skylines",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg?t=1797529722",
+"price": 245.7,
+"full": 819.0,
+"discount": 70,
+"low": 245.7
+},
+{
+"id": 1336490,
+"name": "Against the Storm",
+"img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/4df5edc84dea5dae1269f3f95c2bd2cf22333af6/header.jpg?t=1797516394",
+"price": 49.9,
+"full": 499.0,
+"discount": 90,
+"low": 49.9
 }
 ]
 }
