@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ราคาเกมไทย</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#12141a;color:#e8e8ea;max-width:1100px;margin:auto;padding:16px}
+input,select,button{font-size:15px;padding:9px 12px;border-radius:8px;border:1px solid #333845;background:#1c1f28;color:#e8e8ea}
+input{width:100%;box-sizing:border-box}
+#bar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+button.on{background:#3b6cf6;border-color:#3b6cf6}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.card{background:#1c1f28;border-radius:10px;overflow:hidden;text-decoration:none;color:inherit}
+.card img{width:100%;aspect-ratio:460/215;object-fit:cover;display:block}
+.body{padding:10px}
+.name{font-weight:600;margin-bottom:6px}
+.price{font-size:18px;font-weight:700}
+.off{background:#1f8f4c;border-radius:5px;padding:1px 6px;font-size:13px;margin-right:6px}
+s,.low{color:#999;font-size:13px}
+s{margin-left:6px}
+</style>
+</head>
+<body>
+<h1>ราคาเกมไทย</h1>
+<p id="updated" class="low"></p>
+<input id="q" placeholder="ค้นหาชื่อเกม">
+<div id="bar">
+  <button data-f="all" class="on">ทั้งหมด</button>
+  <button data-f="sale">ลดราคา</button>
+  <button data-f="deep">ลด 80%+</button>
+  <button data-f="cheap">ไม่เกิน ฿300</button>
+  <button data-f="low">ต่ำสุดที่เคยเก็บ</button>
+  <button data-f="free">ฟรี</button>
+  <select id="sort">
+    <option value="discount">ลดมากสุด</option>
+    <option value="price">ราคาถูกสุด</option>
+    <option value="name">ชื่อ A-Z</option>
+  </select>
+</div>
+<p id="status">กำลังโหลด...</p>
+<div id="list"></div>
+<script>
+const $ = id => document.getElementById(id);
+const baht = n => '฿' + Number(n).toLocaleString('th-TH');
+const has = g => g.price !== null;
+const FILTERS = {
+  all: () => true,
+  sale: g => g.discount > 0,
+  deep: g => g.discount >= 80,
+  cheap: g => has(g) && g.price > 0 && g.price <= 300,
+  low: g => g.discount > 0 && g.low !== null && g.price <= g.low,
+  free: g => g.price === 0
+};
+const SORTS = {
+  discount: (a, b) => b.discount - a.discount,
+  price: (a, b) => (has(a) ? a.price : Infinity) - (has(b) ? b.price : Infinity) || 0,
+  name: (a, b) => a.name.localeCompare(b.name)
+};
+let games = [], filter = 'all';
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text) e.textContent = text;
+  return e;
+}
+function card(g) {
+  const a = el('a', 'card');
+  a.href = 'https://store.steampowered.com/app/' + encodeURIComponent(g.id) + '/?cc=th';
+  a.target = '_blank';
+  if (g.img) {
+    const img = el('img');
+    img.src = g.img; img.alt = ''; img.loading = 'lazy';
+    a.append(img);
+  }
+  const body = el('div', 'body'), price = el('div', 'price');
+  if (g.discount) price.append(el('span', 'off', '-' + g.discount + '%'));
+  price.append(!has(g) ? 'ยังไม่มีราคา' : g.price === 0 ? 'ฟรี' : baht(g.price));
+  if (g.discount) price.append(el('s', '', baht(g.full)));
+  body.append(el('div', 'name', g.name), price);
+  if (g.low !== null) body.append(el('div', 'low', 'ต่ำสุดที่เคยเก็บ ' + baht(g.low)));
+  a.append(body);
+  return a;
+}
+function render() {
+  const q = $('q').value.toLowerCase();
+  const shown = games.filter(g => g.name.toLowerCase().includes(q) && FILTERS[filter](g))
+                     .sort(SORTS[$('sort').value]);
+  $('status').textContent = games.length ? shown.length + ' เกม' : 'ยังไม่มีข้อมูล ';
+  $('list').replaceChildren(...shown.map(card));
+}
+$('q').oninput = render;
+$('sort').onchange = render;
+document.querySelectorAll('button[data-f]').forEach(b => b.onclick = () => {
+  filter = b.dataset.f;
+  document.querySelectorAll('button[data-f]').forEach(x => x.classList.toggle('on', x === b));
+  render();
+});
+fetch('data.json', {cache: 'no-store'})
+  .then(r => { if (!r.ok) throw new Error('ยังไม่มี data.json'); return r.json(); })
+  .then(d => {
+    games = d.games.filter(g => g.name);
+    $('updated').textContent = 'อัปเดตเมื่อ ' + new Date(d.updated).toLocaleString('th-TH');
+    render();
+  })
+  .catch(e => $('status').textContent = 'โหลดไม่ได้: ' + e.message);
+</script>
+</body>
+</html>
