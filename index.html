@@ -5,102 +5,196 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ราคาเกมไทย</title>
 <style>
-body{font-family:system-ui,sans-serif;background:#12141a;color:#e8e8ea;max-width:1100px;margin:auto;padding:16px}
-input,select,button{font-size:15px;padding:9px 12px;border-radius:8px;border:1px solid #333845;background:#1c1f28;color:#e8e8ea}
-input{width:100%;box-sizing:border-box}
+:root{--bg:#12141a;--card:#1c1f28;--line:#333845;--text:#ececef;--dim:#9a9ea9;--accent:#3b6cf6;--green:#1f8f4c}
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);max-width:1100px;margin:auto;padding:16px}
+h1{margin:4px 0}
+.dim{color:var(--dim);font-size:13px}
+input,select,button,.btn{font:inherit;padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;text-decoration:none}
+input{width:100%;cursor:text;margin-top:10px}
 #bar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-button.on{background:#3b6cf6;border-color:#3b6cf6}
-#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
-.card{background:#1c1f28;border-radius:10px;overflow:hidden;text-decoration:none;color:inherit}
-.card img{width:100%;aspect-ratio:460/215;object-fit:cover;display:block}
+button.on{background:var(--accent);border-color:var(--accent)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{background:var(--card);border-radius:10px;overflow:hidden;position:relative;cursor:pointer;border:1px solid transparent}
+.card:hover,.card:focus-visible{border-color:var(--accent)}
+.card img,dialog img{width:100%;aspect-ratio:460/215;object-fit:cover;display:block}
 .body{padding:10px}
 .name{font-weight:600;margin-bottom:6px}
-.price{font-size:18px;font-weight:700}
-.off{background:#1f8f4c;border-radius:5px;padding:1px 6px;font-size:13px;margin-right:6px}
-s,.low{color:#999;font-size:13px}
-s{margin-left:6px}
+.price{font-size:19px;font-weight:700}
+.off{background:var(--green);border-radius:5px;padding:1px 6px;font-size:13px;margin-right:6px}
+s{color:var(--dim);font-size:13px;margin-left:6px}
+.fav{position:absolute;top:6px;right:6px;padding:2px 9px;font-size:20px;background:#000a}
+.fav.on{color:#ffcc33;background:#000c}
+#more{display:block;margin:16px auto}
+#more[hidden]{display:none}
+dialog{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:0;width:min(520px,94vw)}
+dialog::backdrop{background:#000b}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+svg{width:100%;height:auto;margin-top:10px}
+svg text{fill:var(--dim);font-size:12px}
 </style>
 </head>
 <body>
 <h1>ราคาเกมไทย</h1>
-<p id="updated" class="low"></p>
-<input id="q" placeholder="ค้นหาชื่อเกม">
+<div id="updated" class="dim">ราคา Steam โซนไทย</div>
+<input id="q" type="search" placeholder="ค้นหาชื่อเกม" aria-label="ค้นหาชื่อเกม">
 <div id="bar">
-  <button data-f="all" class="on">ทั้งหมด</button>
+  <button data-f="all">ทั้งหมด</button>
+  <button data-f="fav">★ รายการโปรด</button>
   <button data-f="sale">ลดราคา</button>
   <button data-f="deep">ลด 80%+</button>
   <button data-f="cheap">ไม่เกิน ฿300</button>
   <button data-f="low">ต่ำสุดที่เคยเก็บ</button>
+  <button data-f="th">มีภาษาไทย</button>
   <button data-f="free">ฟรี</button>
-  <select id="sort">
+  <select id="sort" aria-label="เรียงตาม">
     <option value="discount">ลดมากสุด</option>
-    <option value="price">ราคาถูกสุด</option>
+    <option value="cheap">ราคาถูกสุด</option>
+    <option value="expensive">ราคาแพงสุด</option>
     <option value="name">ชื่อ A-Z</option>
   </select>
 </div>
-<p id="status">กำลังโหลด...</p>
+<p id="status" class="dim" role="status">กำลังโหลด...</p>
 <div id="list"></div>
+<button id="more" hidden>แสดงเพิ่ม</button>
+<dialog id="detail"></dialog>
 <script>
 const $ = id => document.getElementById(id);
+const PAGE = 48;
 const baht = n => '฿' + Number(n).toLocaleString('th-TH');
 const has = g => g.price !== null;
+const thDate = d => new Date(d).toLocaleDateString('th-TH', {day: 'numeric', month: 'short', year: '2-digit'});
+let games = [], filter = 'all', limit = PAGE, favs = new Set();
+try { favs = new Set(JSON.parse(localStorage.getItem('favs') || '[]')); } catch (e) {}
+
 const FILTERS = {
   all: () => true,
+  fav: g => favs.has(g.id),
   sale: g => g.discount > 0,
   deep: g => g.discount >= 80,
   cheap: g => has(g) && g.price > 0 && g.price <= 300,
   low: g => g.discount > 0 && g.low !== null && g.price <= g.low,
+  th: g => g.th,
   free: g => g.price === 0
 };
 const SORTS = {
   discount: (a, b) => b.discount - a.discount,
-  price: (a, b) => (has(a) ? a.price : Infinity) - (has(b) ? b.price : Infinity) || 0,
+  cheap: (a, b) => (has(a) ? a.price : 1e12) - (has(b) ? b.price : 1e12),
+  expensive: (a, b) => (has(b) ? b.price : -1) - (has(a) ? a.price : -1),
   name: (a, b) => a.name.localeCompare(b.name)
 };
-let games = [], filter = 'all';
+
 function el(tag, cls, text) {
   const e = document.createElement(tag);
   if (cls) e.className = cls;
-  if (text) e.textContent = text;
+  if (text !== undefined) e.textContent = text;
   return e;
 }
+function priceLine(g) {
+  const p = el('div', 'price');
+  if (g.discount) p.append(el('span', 'off', '-' + g.discount + '%'));
+  p.append(!has(g) ? 'ยังไม่มีราคา' : g.price === 0 ? 'ฟรี' : baht(g.price));
+  if (g.discount) p.append(el('s', '', baht(g.full)));
+  return p;
+}
+function favButton(g, cls) {
+  const b = el('button', cls);
+  const paint = () => {
+    const on = favs.has(g.id);
+    b.textContent = cls === 'fav' ? (on ? '★' : '☆') : (on ? '★ อยู่ในรายการโปรด' : '☆ เพิ่มในรายการโปรด');
+    b.classList.toggle('on', on && cls === 'fav');
+    b.setAttribute('aria-label', on ? 'เอาออกจากรายการโปรด' : 'เพิ่มในรายการโปรด');
+  };
+  b.onclick = e => {
+    e.stopPropagation();
+    favs.has(g.id) ? favs.delete(g.id) : favs.add(g.id);
+    try { localStorage.setItem('favs', JSON.stringify([...favs])); } catch (err) {}
+    paint(); render();
+  };
+  b.onkeydown = e => e.stopPropagation();
+  paint();
+  return b;
+}
+function picture(g) {
+  const img = el('img');
+  img.src = g.img; img.alt = ''; img.loading = 'lazy';
+  img.onerror = () => img.style.visibility = 'hidden';
+  return img;
+}
 function card(g) {
-  const a = el('a', 'card');
-  a.href = 'https://store.steampowered.com/app/' + encodeURIComponent(g.id) + '/?cc=th';
-  a.target = '_blank';
-  if (g.img) {
-    const img = el('img');
-    img.src = g.img; img.alt = ''; img.loading = 'lazy';
-    a.append(img);
-  }
-  const body = el('div', 'body'), price = el('div', 'price');
-  if (g.discount) price.append(el('span', 'off', '-' + g.discount + '%'));
-  price.append(!has(g) ? 'ยังไม่มีราคา' : g.price === 0 ? 'ฟรี' : baht(g.price));
-  if (g.discount) price.append(el('s', '', baht(g.full)));
-  body.append(el('div', 'name', g.name), price);
-  if (g.low !== null) body.append(el('div', 'low', 'ต่ำสุดที่เคยเก็บ ' + baht(g.low)));
-  a.append(body);
-  return a;
+  const c = el('div', 'card'), body = el('div', 'body');
+  c.tabIndex = 0;
+  body.append(el('div', 'name', g.name), priceLine(g));
+  if (g.th) body.append(el('div', 'dim', 'รองรับภาษาไทย'));
+  c.append(picture(g), body, favButton(g, 'fav'));
+  c.onclick = () => open_(g);
+  c.onkeydown = e => { if (e.key === 'Enter') open_(g); };
+  return c;
+}
+function chart(g) {
+  const h = (g.hist || []).map(([d, p]) => [Date.parse(d), p]);
+  if (!h.length) return el('p', 'dim', 'ยังไม่มีประวัติราคา');
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 480 180');
+  const add = (tag, attrs, text) => {
+    const n = document.createElementNS(NS, tag);
+    for (const k in attrs) n.setAttribute(k, attrs[k]);
+    if (text) n.textContent = text;
+    svg.append(n);
+  };
+  const t0 = h[0][0], t1 = Math.max(Date.parse(g.seen), h[h.length - 1][0] + 864e5);
+  const max = Math.max(...h.map(x => x[1])) || 1;
+  const x = t => 8 + (t - t0) / (t1 - t0) * 464, y = p => 150 - p / max * 125;
+  let d = 'M' + x(t0) + ' ' + y(h[0][1]);
+  h.slice(1).forEach(([t, p]) => d += 'H' + x(t) + 'V' + y(p));
+  d += 'H' + x(t1);
+  add('line', {x1: 8, x2: 472, y1: 150, y2: 150, stroke: '#444'});
+  add('path', {d, fill: 'none', stroke: '#3b6cf6', 'stroke-width': 3});
+  add('text', {x: 8, y: 14}, 'สูงสุดในกราฟ ' + baht(max));
+  add('text', {x: 8, y: 170}, thDate(t0));
+  add('text', {x: 472, y: 170, 'text-anchor': 'end'}, thDate(t1));
+  return svg;
+}
+function open_(g) {
+  const dlg = $('detail'), body = el('div', 'body'), actions = el('div', 'actions');
+  const link = el('a', 'btn', 'เปิดใน Steam ↗');
+  link.href = 'https://store.steampowered.com/app/' + encodeURIComponent(g.id) + '/?cc=th';
+  link.target = '_blank'; link.rel = 'noopener';
+  const close = el('button', '', 'ปิด');
+  close.onclick = () => dlg.close();
+  actions.append(link, favButton(g, ''), close);
+  body.append(el('div', 'name', g.name), priceLine(g));
+  if (g.low !== null) body.append(el('div', 'dim', 'ต่ำสุดที่เคยเก็บ ' + baht(g.low)));
+  body.append(chart(g), actions);
+  dlg.replaceChildren(picture(g), body);
+  dlg.showModal();
 }
 function render() {
-  const q = $('q').value.toLowerCase();
+  const q = $('q').value.trim().toLowerCase();
   const shown = games.filter(g => g.name.toLowerCase().includes(q) && FILTERS[filter](g))
                      .sort(SORTS[$('sort').value]);
-  $('status').textContent = games.length ? shown.length + ' เกม' : 'ยังไม่มีข้อมูล ';
-  $('list').replaceChildren(...shown.map(card));
+  $('status').textContent = shown.length ? shown.length + ' เกม'
+    : filter === 'fav' && !q ? 'ยังไม่มีรายการโปรด กด ☆ บนเกมเพื่อเพิ่ม'
+    : 'ไม่พบเกม ลองเปลี่ยนคำค้นหรือตัวกรอง';
+  $('list').replaceChildren(...shown.slice(0, limit).map(card));
+  $('more').hidden = shown.length <= limit;
+  document.querySelectorAll('button[data-f]').forEach(b => b.classList.toggle('on', b.dataset.f === filter));
 }
-$('q').oninput = render;
-$('sort').onchange = render;
-document.querySelectorAll('button[data-f]').forEach(b => b.onclick = () => {
-  filter = b.dataset.f;
-  document.querySelectorAll('button[data-f]').forEach(x => x.classList.toggle('on', x === b));
-  render();
-});
+const reset = () => { limit = PAGE; render(); };
+$('q').oninput = reset;
+$('sort').onchange = reset;
+$('more').onclick = () => { limit += PAGE; render(); };
+$('detail').onclick = e => { if (e.target === $('detail')) $('detail').close(); };
+document.querySelectorAll('button[data-f]').forEach(b => b.onclick = () => { filter = b.dataset.f; reset(); });
+
 fetch('data.json', {cache: 'no-store'})
-  .then(r => { if (!r.ok) throw new Error('ยังไม่มี data.json'); return r.json(); })
+  .then(r => { if (!r.ok) throw new Error('ยังไม่มีข้อมูล'); return r.json(); })
   .then(d => {
     games = d.games.filter(g => g.name);
-    $('updated').textContent = 'อัปเดตเมื่อ ' + new Date(d.updated).toLocaleString('th-TH');
+    games.forEach(g => g.seen = d.updated);
+    $('updated').textContent = 'ราคา Steam โซนไทย อัปเดตเมื่อ ' +
+      new Date(d.updated).toLocaleString('th-TH', {dateStyle: 'medium', timeStyle: 'short'});
     render();
   })
   .catch(e => $('status').textContent = 'โหลดไม่ได้: ' + e.message);
